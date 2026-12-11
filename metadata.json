@@ -1,0 +1,6 @@
+{
+  "name": "Eman Flowers",
+  "description": "Discover Eman Flowers for elegant floral arrangements, event decoration and beautiful celebration styling. Contact us on WhatsApp to discuss your event.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
